@@ -1,0 +1,1 @@
+import {Link} from "react-router-dom";export default function Offers(){return <section className="offer-page"><div className="eyebrow">LUXE PRIVATE OFFER</div><h1>YOUR FIRST<br/><i>LUXE VISIT.</i></h1><p>Receive a complimentary consultation with any first-time booking.</p><Link className="btn" to="/booking">Claim your visit →</Link></section>}

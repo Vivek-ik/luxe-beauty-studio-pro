@@ -1,0 +1,2 @@
+import {Link} from "react-router-dom";import {ArrowUpRight} from "lucide-react";
+export default function Button({to="/booking",children="Book Appointment",outline=false}){return <Link to={to} className={outline?"btn outline":"btn"}>{children}<ArrowUpRight size={16}/></Link>}

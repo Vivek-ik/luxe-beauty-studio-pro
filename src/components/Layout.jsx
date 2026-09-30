@@ -1,0 +1,2 @@
+import {Outlet,useLocation} from "react-router-dom";import {AnimatePresence,motion} from "framer-motion";import Nav from "./Nav";import Footer from "./Footer";
+export default function Layout(){const loc=useLocation();return <><Nav/><AnimatePresence mode="wait"><motion.main key={loc.pathname} initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} exit={{opacity:0,y:-8}} transition={{duration:.35}}><Outlet/></motion.main></AnimatePresence><Footer/></>}
