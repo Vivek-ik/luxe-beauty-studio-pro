@@ -3,8 +3,8 @@ import { ArrowUpRight } from "lucide-react";
 import Reveal from "./Reveal";
 export default function ServiceCard({ s, i }) {
   return (
-    <Link className="service-card" to={"/services/" + s.slug}>
-      <Reveal key={s.slug}>
+    <Link key={s.slug} className="service-card" to={"/services/" + s.slug}>
+      <Reveal>
         <small>{s.eyebrow}</small>
         <div className="service-number">{String(i + 1).padStart(2, "0")}</div>
         <h3>{s.name}</h3>

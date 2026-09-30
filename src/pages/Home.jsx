@@ -169,7 +169,7 @@ export default function Home() {
         </div>
         <div className="artist-grid">
           {artists.slice(0, 3).map((a, i) => (
-            <Link to="/artists" className={"artist-card ac" + i}>
+            <Link key={a.name} to="/artists" className={"artist-card ac" + i}>
               <Reveal key={a.name}>
                 <div className="portrait" />
                 <div className="artist-meta">
